@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - GameZone</title>
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <!-- Logo -->
+    <div class="logo-container">
+      <img src="img/control.png" alt="Control GameZone" class="logo"/>
+    </div>
+
+    <h1>Iniciar Sesión</h1>
+    <p>Accede a tu cuenta y continúa tu aventura.</p>
+
+    <!-- Formulario de Login -->
+    <form id="loginForm" novalidate>
+      <label for="loginCorreo">Correo</label>
+      <input type="email" id="loginCorreo" placeholder="usuario@duoc.cl" required/>
+
+      <label for="loginPassword">Contraseña</label>
+      <input type="password" id="loginPassword" placeholder="********" required/>
+
+      <button type="submit">Ingresar</button>
+      <p class="muted">¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
